@@ -1,0 +1,13 @@
+# 编译输出
+target/
+*.class
+
+# IDE 配置文件
+.idea/
+*.iml
+
+# 敏感配置文件
+src/main/webapp/META-INF/context.xml
+
+# 日志文件
+*.log

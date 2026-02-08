@@ -1,0 +1,234 @@
+/* 基础重置和全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Microsoft YaHei', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* 主容器样式 */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+
+/* 标题样式 */
+h2.text-center {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #3498db;
+    font-weight: 600;
+}
+
+/* 表单整体样式 */
+#appointmentForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+/* 卡片容器样式 */
+.card {
+    grid-column: 1 / -1;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.card-header {
+    background-color: #3498db;
+    color: white;
+    padding: 15px 20px;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+/* 表单组样式 - 两列布局 */
+.form-group.row {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.col-sm-3 {
+    text-align: right;
+    font-weight: 500;
+    color: #495057;
+}
+
+.col-sm-9 {
+    width: 100%;
+}
+
+/* 输入控件样式 */
+.form-control {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+    outline: none;
+}
+
+select.form-control {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 16px;
+}
+
+/* 单选按钮组样式 */
+.form-check-inline {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 15px;
+}
+
+.form-check-input {
+    margin-right: 8px;
+}
+
+/* 校区选择单选按钮样式 */
+#campusOptions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #3498db;
+}
+
+.campus-option {
+    display: flex;
+    align-items: center;
+}
+
+.campus-option input {
+    margin-right: 10px;
+}
+
+/* 按钮样式 */
+.btn {
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+    grid-column: 1 / -1;
+    justify-self: center;
+    padding: 12px 30px;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    color: white;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+}
+
+/* 随行人员表单样式 */
+.companion-form {
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #dee2e6;
+}
+
+.remove-companion {
+    margin-top: 10px;
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+/* 公务访问信息区域 */
+#officialInfo {
+    background-color: #f1f8fe;
+    padding: 20px;
+    border-radius: 6px;
+    margin-top: 20px;
+    border: 1px dashed #3498db;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    #appointmentForm {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.row {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .col-sm-3 {
+        text-align: left;
+    }
+}
+
+/* 动画效果 */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* 必填字段标记 */
+.required:after {
+    content: " *";
+    color: #e74c3c;
+}

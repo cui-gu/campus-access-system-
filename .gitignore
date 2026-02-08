@@ -1,0 +1,42 @@
+# 编译输出
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE 配置文件
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# 日志文件
+*.log
+
+# 敏感配置文件（包含数据库密码等）
+**/context.xml
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/
+mvnw
+mvnw.cmd
+
+# 临时文件
+*.tmp
+*.bak
+*.swp
+*~
+
+# 原始 Word 文档（包含个人信息，不上传）
+*.docx
+*.doc
+
+# 如果 PDF 也包含个人信息，取消下面的注释
+# *.pdf

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Context reloadable="true">
+    <Resource
+        name="jdbc/webstoreDS"
+        type="javax.sql.DataSource"
+        maxTotal="50"
+        maxIdle="20"
+        minIdle="5"
+        driverClassName="com.mysql.cj.jdbc.Driver"
+        url="jdbc:mysql://localhost:3306/webstore?useUnicode=true&amp;characterEncoding=UTF-8&amp;useSSL=true&amp;serverTimezone=GMT%2B8"
+        username="root"
+        password="YOUR_DATABASE_PASSWORD_HERE"//输入你的数据库密码
+        maxWaitMillis="5000"/>
+</Context>
